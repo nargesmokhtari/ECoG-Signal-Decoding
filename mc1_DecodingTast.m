@@ -1,8 +1,8 @@
 %% Step 1: Load ECoG and Motion Data 
 clear; clc;
 
-load('D:\فایل های mc-1\data\mc-1\Bilateral\2018-07-12_(S1)\ECoG.mat');
-load('D:\فایل های mc-1\data\mc-1\Bilateral\2018-07-12_(S1)\Motion.mat');
+load('D:\data\mc-1\Bilateral\2018-07-12_(S1)\ECoG.mat');
+load('D:\data\mc-1\data\mc-1\Bilateral\2018-07-12_(S1)\Motion.mat');
 
 %% Step 2: ECoG Preprocessing
 
