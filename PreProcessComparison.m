@@ -1,6 +1,6 @@
 clc; clear;
 
-base_path = 'D:\فایل های mc-1\data\mc-1\Bilateral\2018-07-12_(S1)\';
+base_path = 'D:\data\mc-1\Bilateral\2018-07-12_(S1)\';
 
 load(fullfile(base_path, 'ECoG.mat'));     % ECoG, ECoG_time, Fs
 load(fullfile(base_path, 'Motion.mat'));   % Right_Wrist, Left_Wrist, Motion_time, Fsm
@@ -46,7 +46,7 @@ ylabel('Amplitude');
 title('Zoomed ECoG Signal (2 seconds)');
 
 channel = 1;
-segment = ECoG(1:Fs*5, channel);  % 5 ثانیه اول
+segment = ECoG(1:Fs*5, channel);  % first 5 seconds
 segment_filt = ecog_filtered(1:Fs*5, channel);
 
 %% Power Spectrum (PSD)
