@@ -1,7 +1,7 @@
 clc;
 clear;
 
-ecog_file = 'D:\فایل های mc-1\data\mc-1\Bilateral\2018-07-12_(S1)\ECoG.mat';
+ecog_file = 'D:\data\mc-1\Bilateral\2018-07-12_(S1)\ECoG.mat';
 load(ecog_file);  
 
 ecog = ECoG;
