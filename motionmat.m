@@ -3,7 +3,7 @@ clc;
 clear;
 
 % Load motion data
-motion_file = 'D:\فایل های mc-1\data\mc-1\Bilateral\2018-07-12_(S1)\Motion.mat';
+motion_file = 'D:\data\mc-1\Bilateral\2018-07-12_(S1)\Motion.mat';
 load(motion_file);   % Should load variables: Right_Wrist, Left_Wrist, Motion_time, Fsm
 
 wrist = Right_Wrist;
