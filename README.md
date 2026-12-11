@@ -28,11 +28,3 @@ Open the project directory in MATLAB. Before running any script, inspect its inp
 ## Reproducibility and data availability
 
 The exact dataset, preprocessing parameters, model configuration, execution order, MATLAB release, required toolboxes, and evaluation results have not yet been documented. No performance metrics are reported here until the experimental outputs can be verified. Obtain any neural recordings from their authorized source under the applicable data-use terms.
-
-## Project status
-
-Research and educational code. Not validated for clinical use.
-
-## Author
-
-Narges Mokhtari — [GitHub](https://github.com/nargesmokhtari)
